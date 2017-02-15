@@ -1,3 +1,6 @@
+Link courses projektiplaani juhisele  
+[Projektiplaani juhis](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan)  
+
 Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada: JavaScript, NodeJS server, HTML, CSS, MySQL, Heroku hosting service  
 Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad?  
 Kes tegeleb millega meeskonnas?  

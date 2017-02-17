@@ -3,19 +3,19 @@ Link courses projektiplaani juhisele
 
 Technologies and programming languages
 
-Front-end: HTML/CSS, Bootstrap, JavaScript
-Back-end : PostgreSQL, JavaScript (Node), Heroku hosting service  
+Front-end: HTML/CSS, Bootstrap, JavaScript  
+Back-end : PostgreSQL, JavaScript (Node), Heroku hosting service    
 
-Tambet : CEO SCRUM Master,  Back-end,
-Kevin :  CTO Testija, Dokumenteerija
-Martti : CFO Quality Assurance, Front-end
+Tambet : CEO SCRUM Master,  Back-end,  
+Kevin :  CTO Testija, Dokumenteerija  
+Martti : CFO Quality Assurance, Front-end  
 Overall throughout the project the team is in close contact with eachother and if need be can assist eachother in different tasks i.e maybe the designer will work on the database or the other way around.
   
 
-Palju aega keegi saab panustada projekti?   
-Everbody will do the their best to come to the practical session when it is necesarry.
-For every stage we will do a meeting atleast once aka 7 meetings minimum.
-The amount of work-hours each week for every teammember will be atleast 2 hours from home.
+Palju aega keegi saab panustada projekti?     
+Everbody will do the their best to come to the practical session when it is necesarry.  
+For every stage we will do a meeting atleast once aka 7 meetings minimum.  
+The amount of work-hours each week for every teammember will be atleast 2 hours from home.  
 M
 
 Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? 

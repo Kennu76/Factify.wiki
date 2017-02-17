@@ -1,16 +1,11 @@
 Link courses projektiplaani juhisele  
 [Projektiplaani juhis](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan)  
 
-Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada: 
+Technologies and programming languages
 
 Front-end: HTML/CSS, Bootstrap, JavaScript
 Back-end : PostgreSQL, JavaScript (Node), Heroku hosting service  
 
-Meeskonna ja rolli kirjeldus:
-Kuidas te näete et teie meeskonnas rollid jagunevad?  
-Kes tegeleb millega meeskonnas?  
-Kas keegi pühendub rohkem välimusele? Martti?  
-keegi teine loogikale? Kevin, Tambet??  
 Tambet : CEO SCRUM Master,  Back-end,
 Kevin :  CTO Testija, Dokumenteerija
 Martti : CFO Quality Assurance, Front-end
@@ -20,47 +15,52 @@ Overall throughout the project the team is in close contact with eachother and i
 Palju aega keegi saab panustada projekti?   
 Everbody will do the their best to come to the practical session when it is necesarry.
 For every stage we will do a meeting atleast once aka 7 meetings minimum.
+The amount of work-hours each week for every teammember will be atleast 2 hours from home.
+M
 
-Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?   
-Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?  
+Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? 
+Mostly people will have less time at the second-half of the semester.
+
 Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi.  
 NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.  
 Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.  
 
+Plan by stages
 1.etapp
+repo, projektiplaan, prototüüp 1+6+3
+testkeskonda herokusse 6
 
-1.etapp
-1.etapp
-1.etapp
-1.etapp
-1.etapp
-1.etapp
+2.etapp
+Andmete salvestamine andmebaasi 1
+Andmebaasi andmete esitamine (sh. JOIN lause) 1
+Agregeeritud andmete esitamine 1
+Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) 1
+interaktiivne ehk rakendusesisene abiinfo - tabelis faktide kuupäeva näitamine 1
+AJAX kasutamine 3
 
-Andmete salvestamine andmebaasi
-Andmebaasi andmete esitamine (sh. JOIN lause)
-Agregeeritud andmete esitamine
-Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust)
-Leheosade hilisem laadimine
-interaktiivne ehk rakendusesisene abiinfo
-AJAX viited (bookmarks)
-Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
-CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili
-Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)
-Keskmise keerukusega võtted (3p/võte):
-Andmete surumine (st. data push)
-Pangalingi kasutamine
-Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
-AJAX kasutamine
-Veebilehel sisu esitamine kaardil
-Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)
-mitmekeelne kasutajaliides
-Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
-Prototüüp (tähtajaline, 1. etapp)
-Keerukamad võtted (6p/võte)
-Autentimine (ID-kaart)
-Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)
-Automaattestid (tähtajaline, 6. etapp)
-Jõudlustestid (tähtajaline, 6. etapp)
-Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)
-Projektiplaan (tähtajaline, 1. etapp)
+3.etapp
+Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 3
+Leheosade hilisem laadimine - kommentaaride juurde laadimine 1
+AJAX viited (bookmarks) 1
+Andmete surumine (st. data push) 3
+Autentimine (Facebook) 3
+
+4.etapp
+Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 1
+CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili 1
+mitmekeelne kasutajaliides 3
+
+5.etapp
+VARUETAPP
+---------XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) 3
+
+6.etapp
+Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) 6
+Automaattestid (tähtajaline, 6. etapp) 6
+Jõudlustestid (tähtajaline, 6. etapp) 6
+7.etapp
+BESST SHOWMANSHIP
+SUM = 62
+
+
+---------XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) 3

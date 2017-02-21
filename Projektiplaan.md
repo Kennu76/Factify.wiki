@@ -1,18 +1,18 @@
-**Link to guide **  
+**Link to guide**  
 [Projectplan](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan)  
 
-**Technologies and programming languages:  **  
+**Technologies and programming languages:**  
 Front-end: HTML/CSS, Bootstrap, JavaScript  
 Back-end : PostgreSQL, JavaScript (Node), Heroku hosting service    
 
-** Roles of teammates**  
+**Roles of teammates**  
 Tambet : CEO SCRUM Master,  Back-end  
 Kevin :  CTO Testija, Dokumenteerija  
 Martti : CFO Quality Assurance, Front-end  
 Overall throughout the project the team is in close contact with eachother and if need be can assist eachother in different tasks i.e maybe the designer will work on the database or the other way around.  
   
 
-**Time commitment for project:   **   
+**Time commitment for project:**   
 Everbody will do the their best to come to the practical session when it is necesarry.  
 For every stage we will do a meeting atleast once aka 7 meetings minimum.  
 The amount of work-hours each week for every teammember will be atleast 2 hours from home.  

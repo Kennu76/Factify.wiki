@@ -1,19 +1,19 @@
 ### Factify
 
-Liikmed:
+Members:
 Kevin Kanarbik  
 Tambet Uutsalu  
 Martti Kakk  
 
-Veebilehes saavad sisselogitud kasutajad postita lahedaid fakte ükskõik millesti.
-Kasutajad saavad kas 'Like'-ida või 'Dislike'-ida. Iga postituse like-dislike kogusumma määrab tema ebatabelis olevat positsiooni.
+On the webpage users can post awesome and funny facts about EVERYTHING.  
+Other users can either 'Like' or 'Dislike' the facts. Every fact-post has its own like-dislike summed score which determins its overall position on the scoretable.
 
-Funktsionaalsused :   
-1) Kasutajad saavad lugeda ja postitada fakte.  
-2) Kasutajad saavad like/dislike.  
-3) Kasutajad postitusi populaarsuse(like-dislike arvu järgi) sorteerida.  
-4) Esilehel näidatakse populaarsemaid viimase teema ajal.  
-5) Kasutajad saavad kommenteerida postitusi.  
+Functional requirements:  
+1) Users can read and post facts.  
+2) Users can like or dislike facts.  
+3) Users can sort posts by popularity (like-dislike count).  
+4) The most recently popular facts are seen on the frontpage.  
+5) Users can comment the posts.  
 
-[1. etapp](https://github.com/Kennu76/Factify/wiki/1.etapp)   
-[Projektiplaan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  
+[1. stage](https://github.com/Kennu76/Factify/wiki/1.etapp)   
+[Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  

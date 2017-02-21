@@ -1,12 +1,12 @@
-Link courses  
-[Projektiplaani juhis](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan)  
+**Link to guide **  
+[Projectplan](https://courses.cs.ut.ee/2017/vl/spring/Main/Projektiplaan)  
 
-**Technologies and programming languages:  **
+**Technologies and programming languages:  **  
 Front-end: HTML/CSS, Bootstrap, JavaScript  
 Back-end : PostgreSQL, JavaScript (Node), Heroku hosting service    
 
-** Roles of teammates**
-Tambet : CEO SCRUM Master,  Back-end,  
+** Roles of teammates**  
+Tambet : CEO SCRUM Master,  Back-end  
 Kevin :  CTO Testija, Dokumenteerija  
 Martti : CFO Quality Assurance, Front-end  
 Overall throughout the project the team is in close contact with eachother and if need be can assist eachother in different tasks i.e maybe the designer will work on the database or the other way around.  
@@ -17,12 +17,12 @@ Everbody will do the their best to come to the practical session when it is nece
 For every stage we will do a meeting atleast once aka 7 meetings minimum.  
 The amount of work-hours each week for every teammember will be atleast 2 hours from home.  
 
-**Will people have more time in the beginning of the semester or in the end?** 
+**Will people have more time in the beginning of the semester or in the end?**  
 Mostly people will have less time at the second-half of the semester.
 
 
-**Plan by stages**
-_This is in Estonian._  
+**Plan by stages**  
+_This is in Estonian._   
 
 1.etapp (16 punkti)
 * Repository

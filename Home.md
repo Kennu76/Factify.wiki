@@ -15,5 +15,6 @@ Functional requirements:
 4) The most recently popular facts are seen on the frontpage.  
 5) Users can comment the posts.  
 
-[1. stage](https://github.com/Kennu76/Factify/wiki/1.etapp)   
+[1. stage](https://github.com/Kennu76/Factify/wiki/1.stage
+)   
 [Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  

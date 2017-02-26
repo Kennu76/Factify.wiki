@@ -1,5 +1,5 @@
-[Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%C3%BC%C3%BCp)
-**Action:**
+[Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Protot%C3%BC%C3%BCp)  
+**Action:**  
 For a simple prototype we put our site live and added static pages i.e pages that are not integrated with a database but they show what the pages should contain in the end.  
 The functional requirements:  
 1) Users can read and post facts.  

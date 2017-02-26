@@ -18,3 +18,5 @@ Functional requirements:
 ##[1. stage](https://github.com/Kennu76/Factify/wiki/1.stage)  
    
 ##[Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  
+
+##[Prototype](https://github.com/Kennu76/Factify/wiki/Prototype)

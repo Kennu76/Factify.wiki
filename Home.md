@@ -17,7 +17,7 @@ Functional requirements:
 
 ##[Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  
 
-##[1. stage](https://github.com/Kennu76/Factify/wiki/1.stage)  
+##1. stage  
 * 1.10 Repo creation and handling 
    
   [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium)  
@@ -40,3 +40,11 @@ The user can got to a page which shows the newest facts. [Link](http://factify.h
 * 3.6 Projectplan  
   
   [Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  
+
+##2. stage
+* 1.1 Andmete salvestamine andmebaasi
+* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause)
+* 1.3 Agregeeritud andmete esitamine
+
+* 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+* 1.6 Interaktiivne ehk rakendusesisene abiinfo - tabelis faktide kuupäeva näitamine

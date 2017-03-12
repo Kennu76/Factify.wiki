@@ -20,12 +20,13 @@ Functional requirements:
 ##[Prototype](https://github.com/Kennu76/Factify/wiki/Prototype)  
 
 ##[1. stage](https://github.com/Kennu76/Factify/wiki/1.stage)  
-###1.10 Repo creation and handling  
+1.10 Repo creation and handling  
 [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium)  
 **Action:**  
 Everybody commits something and shows activity.  
 This can be witnessed [here](https://github.com/Kennu76/Factify/graphs/contributors)
-###3.5 Testing enviroment  
+  
+3.5 Testing enviroment  
 [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond)  
 **Action**  
 1. The main page will show a random fact. [Link](http://factify.herokuapp.com/index.html)  

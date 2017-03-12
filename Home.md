@@ -1,6 +1,6 @@
 ### Factify
 
-Members:
+Members:  
 Kevin Kanarbik  
 Tambet Uutsalu  
 Martti Kakk  
@@ -43,7 +43,10 @@ The user can got to a page which shows the newest facts. [Link](http://factify.h
 
 ##2. stage
 * 1.1 Andmete salvestamine andmebaasi [Best facts](https://github.com/Kennu76/Factify/blob/master/client/views/best.hbs)  
+  [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
 * 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) [Create facts](https://github.com/Kennu76/Factify/blob/master/client/views/create-fact.hbs)  
+  [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
 * 1.3 Agregeeritud andmete esitamine
+  [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
 * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 * 1.6 Interaktiivne ehk rakendusesisene abiinfo - tabelis faktide kuupäeva näitamine

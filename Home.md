@@ -52,5 +52,12 @@ The user can got to a page which shows the newest facts. [Link](http://factify.h
 * 1.6 Interaktiivne ehk rakendusesisene abiinfo - tabelis faktide kuupäeva näitamine
   
 <sup>1 2 3</sup>
-[Best facts](https://github.com/Kennu76/Factify/blob/master/client/views/best.hbs), 
-[Create facts](https://github.com/Kennu76/Factify/blob/master/client/views/create-fact.hbs)  
+(1.2, 1.3)
+[Best facts query](https://github.com/Kennu76/Factify/blob/master/app/repositories/bestFactsRepository.js)
+[Best facts view](https://github.com/Kennu76/Factify/blob/master/client/views/best.hbs), 
+(1.1)
+[Create facts](https://github.com/Kennu76/Factify/blob/master/client/views/create-fact.hbs)
+[Create facts query](https://github.com/Kennu76/Factify/blob/master/app/lib/model.js#LN102-LN108)
+
+
+  

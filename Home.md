@@ -19,4 +19,5 @@ Functional requirements:
 
 ##[Prototype](https://github.com/Kennu76/Factify/wiki/Prototype)  
 
-##[1. stage](https://github.com/Kennu76/Factify/wiki/1.stage)  
+= ##[1. stage](https://github.com/Kennu76/Factify/wiki/1.stage) =  
+#1.10 Repo creation and handling

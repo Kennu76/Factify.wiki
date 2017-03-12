@@ -30,9 +30,9 @@ This can be witnessed [here](https://github.com/Kennu76/Factify/graphs/contribut
 * 3.5 Testing enviroment  
   
   [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Testkeskkond)  
-**Action:**
-1. The main page will show a random fact. [Link](http://factify.herokuapp.com/index.html)  
-2. The user can log in or register new account. [Link](http://factify.herokuapp.com/login.html)  
-3. The user can go to the settings page and set account details. [Link](http://factify.herokuapp.com/settings.html)  
-3. The user can go to a page which shows most popular facts and most popular users. [Link](http://factify.herokuapp.com/best.html)  
-4. The user can got to a page which shows the newest facts. [Link](http://factify.herokuapp.com/newest.html)  
+**Action:**  
+The main page will show a random fact. [Link](http://factify.herokuapp.com/index.html)  
+The user can log in or register new account. [Link](http://factify.herokuapp.com/login.html)  
+The user can go to the settings page and set account details. [Link](http://factify.herokuapp.com/settings.html)  
+The user can go to a page which shows most popular facts and most popular users. [Link](http://factify.herokuapp.com/b   est.html)  
+The user can got to a page which shows the newest facts. [Link](http://factify.herokuapp.com/newest.html)  

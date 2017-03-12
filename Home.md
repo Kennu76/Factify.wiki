@@ -17,8 +17,6 @@ Functional requirements:
 
 ##[Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  
 
-##[Prototype](https://github.com/Kennu76/Factify/wiki/Prototype)  
-
 ##[1. stage](https://github.com/Kennu76/Factify/wiki/1.stage)  
 * 1.10 Repo creation and handling 
    
@@ -36,3 +34,9 @@ The user can log in or register new account. [Link](http://factify.herokuapp.com
 The user can go to the settings page and set account details. [Link](http://factify.herokuapp.com/settings.html)  
 The user can go to a page which shows most popular facts and most popular users. [Link](http://factify.herokuapp.com/b   est.html)  
 The user can got to a page which shows the newest facts. [Link](http://factify.herokuapp.com/newest.html)  
+* 2.10 Prototype
+  
+  [Prototype](https://github.com/Kennu76/Factify/wiki/Prototype)  
+* 3.6 Projectplan  
+  
+  [Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  

@@ -2,9 +2,8 @@
 * CSS kehtivus  
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas)  
 * Vastavus WCAG 2.0 standardile:  
-   
 Veebibrauseri tugi:
-
+  
 * Desktop  
 - [ ] Chrome 56.0
 - [ ] IE 11.0

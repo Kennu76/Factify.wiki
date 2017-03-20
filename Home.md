@@ -15,9 +15,9 @@ Functional requirements:
 4) The most recently popular facts are seen on the frontpage.  
 5) Users can comment the posts.  
 
-##[Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  
+## [Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  
 
-##1. stage  
+## 1. stage  
 * 1.10 Repo creation and handling 
    
   [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Koodirepositoorium)  
@@ -41,7 +41,7 @@ The user can got to a page which shows the newest facts. [Link](http://factify.h
   
   [Project plan](https://github.com/Kennu76/Factify/wiki/Projektiplaan)  
 
-##2. stage
+## 2. stage
 * 1.1 Andmete salvestamine andmebaasi <sup>1</sup>  
   [Guide](https://courses.cs.ut.ee/2017/vl/spring/Main/Andmebaas)
 * 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) <sup>2</sup>  

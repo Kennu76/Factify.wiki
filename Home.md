@@ -22,3 +22,5 @@ Functional requirements:
 ## [2. stage](https://github.com/Kennu76/Factify/wiki/2.stage)  
 
 ## [3. stage](https://github.com/Kennu76/Factify/wiki/3.stage)  
+
+## [4. stage](https://github.com/Kennu76/Factify/wiki/4.stage) 

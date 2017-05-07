@@ -36,7 +36,16 @@ This limits the amount of request per user to 6.
 
 **Summary Report**
 
+The test was run for 1 hour.
 ![](http://imgh.us/Summary_Report.jpg)
 
 **Analysis**
 
+Initial registering and login requests were done only 20 times and that is not enough to make any conclusions.
+
+Average request time is 330 which is acceptable, because server is in US. It would be lower, but create fact and myfacts request times respectively were 628 and 595. Which is quite high, but each time there were added new facts and the loading took more time. And myfacts page shows all of your facts.
+
+**Conclusion**
+
+In order to improve performance, we should lower the amount facts that are shown initially in myfacts. 
+All in all 20 users shouldn't cause problems for our webapp.

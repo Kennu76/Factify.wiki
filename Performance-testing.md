@@ -1,4 +1,4 @@
-We used Apache JMEter 3.1 to generate and execute tests.
+We used Apache JMEter 3.1 to generate and execute tests. For recording we used Badboy.
 
 ## Configuration
 

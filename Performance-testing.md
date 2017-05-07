@@ -33,5 +33,10 @@ Actions which are used for a period of time.
 
 This limits the amount of request per user to 6.
 
+
 **Summary Report**
+
+![](http://imgh.us/Summary_Report.jpg)
+
+**Analysis**
 

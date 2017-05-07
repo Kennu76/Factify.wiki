@@ -32,3 +32,6 @@ Actions which are used for a period of time.
 **Constant Throughput Timer**
 
 This limits the amount of request per user to 6.
+
+**Summary Report**
+

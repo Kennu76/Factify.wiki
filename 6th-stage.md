@@ -11,5 +11,14 @@ Kevin used a plugin in Firefox called Selenium IDE to conduct automatic tests to
 The report of the test cases:
 [HTML page preview](http://htmlpreview.github.io/?https://github.com/Kennu76/Factify/blob/master/results2.html)
 
-## Webapplication optimization 1.3.2 [Veebirakenduse optimeerimine](https://courses.cs.ut.ee/2017/vl/Main/Optimeerimine)  
+##Veebirakenduse optimeerimine 1.3.2  
+[Veebirakenduse optimeerimine](https://courses.cs.ut.ee/2017/vl/Main/Optimeerimine)  
 [Report on separate page here](https://github.com/Kennu76/Factify/wiki/Optimization)
+
+##XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) 1.2.7   
+XML is used to represent and transfer data to be displayed on a map.  
+[xml file](https://github.com/Kennu76/Factify/blob/master/client/public/factify.xml)   
+
+##Veebilehel sisu esitamine kaardil 1.2.5  
+Showing where from and how many users are visiting.
+

@@ -10,3 +10,6 @@ Kevin used a plugin in Firefox called Selenium IDE to conduct automatic tests to
 
 The report of the test cases:
 [HTML page preview](http://htmlpreview.github.io/?https://github.com/Kennu76/Factify/blob/master/results2.html)
+
+## Webapplication optimization 1.3.2 ([Veebirakenduse optimeerimine]https://courses.cs.ut.ee/2017/vl/Main/Optimeerimine)  
+[Report on separate page here](https://github.com/Kennu76/Factify/wiki/Optimization)
